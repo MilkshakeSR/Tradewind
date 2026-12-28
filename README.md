@@ -60,4 +60,4 @@ Tradewind is for tracking and information only. It never places real trades and 
 - [Report a problem](https://github.com/MilkshakeSR/Tradewind/issues/new) (Help → Report a Problem… fills in your version details)
 - [Version history](https://github.com/MilkshakeSR/Tradewind/releases)
 
-© 2026 Steven Robertson. All rights reserved.
+© 2026 Milkshake Studio. All rights reserved.
